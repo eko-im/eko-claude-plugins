@@ -16,9 +16,9 @@ Official extensibility (cloud agent / agents docs):
 eko does **not** clone the Claude marketplace into Copilot. Discovery bridge:
 
 ```bash
-npx skills add ekson73/multi-agent-os -g -a github-copilot
+npx skills add eko-im/multi-agent-os -g -a github-copilot
 # or
-npx skills add ekson73/multi-agent-os -g -a '*' -y
+npx skills add eko-im/multi-agent-os -g -a '*' -y
 ```
 
 Docs: [About agent skills](https://docs.github.com/en/copilot/concepts/agents/about-agent-skills).

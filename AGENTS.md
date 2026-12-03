@@ -14,7 +14,7 @@ This repo is a **pack index / marketplace hub**, not a product monorepo.
 
 Naming lock → [`docs/NAMING.md`](./docs/NAMING.md) (DECIDED: `eko-plugin-marketplace`).
 
-Product work → `ekson73/multi-agent-os` (and other upstreams listed in `registry/catalog.json`).
+Product work → `eko-im/multi-agent-os` (and other upstreams listed in `registry/catalog.json`).
 
 
 ## Valores e conduta dos agentes (eko-family, resumo v0.2.0)

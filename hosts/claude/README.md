@@ -4,7 +4,7 @@
 |---|---|
 | **eko status** | `ready` |
 | **Domain** | distribution pointer only — **no** agentic-tools in eko |
-| **Upstream product example** | `maos` → https://github.com/ekson73/multi-agent-os |
+| **Upstream product example** | `maos` → https://github.com/eko-im/multi-agent-os |
 | **Catalog** | `registry/catalog.json` → `providers.claude` (or mapped key) |
 
 ## Why in eko
@@ -19,7 +19,7 @@ Update: `/plugin marketplace update eko-claude-plugins`
 
 ### Optional portable path (skills)
 ```bash
-npx skills add ekson73/multi-agent-os -g -a claude-code
+npx skills add eko-im/multi-agent-os -g -a claude-code
 ```
 Prefer marketplace plugin for full maos commands/agents; skills path is cross-harness subset.
 

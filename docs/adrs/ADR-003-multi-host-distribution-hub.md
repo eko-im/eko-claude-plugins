@@ -11,7 +11,7 @@ Claude-only marketplace name/epistemology is too narrow. Multiple harnesses need
 ## Decision
 1. This repo is a **distribution hub**: Claude marketplace + multi-host **registry/catalog of pointers**.
 2. **Forbidden content trees:** `skills/`, `agents/`, `commands/`, `hooks/` (logic), `mcp-tools/`, product `bin/` clones.
-3. Upstream products (e.g. `maos` @ `ekson73/multi-agent-os`) remain separate repos; entries float per ADR-001.
+3. Upstream products (e.g. `maos` @ `eko-im/multi-agent-os`) remain separate repos; entries float per ADR-001.
 4. Add `registry/catalog.json` with per-provider status: `ready | pending-upstream | docs | n/a`.
 5. Host folders under `hosts/*` hold install docs only.
 6. Rename to **`eko-plugin-marketplace`** (Anima; overturned opaque `eko-pack-index`) is planned (ADR-004); not blocking P0–P1 structure.
