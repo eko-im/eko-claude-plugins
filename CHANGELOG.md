@@ -7,6 +7,12 @@
 - `scripts/validate-catalog.sh`: fails when a workflow uses an action not pinned to a full commit SHA or has no top-level `permissions` block.
 - Added `.github/CODEOWNERS` and `SECURITY.md` (reporting, controls, compromised-upstream tabletop). Issue #2.
 
+## [1.8.5] — 2026-12-03
+
+### Fixed
+- **`multi-agent-os` now points at its current owner, `eko-im/multi-agent-os`.** The repo moved from `ekson73/` to `eko-im/`; every live reference (the `maos` marketplace source, `registry/catalog.json` installs/upstreams, `hosts/*`, `README.md`, `CLAUDE.md`, `AGENTS.md`, `docs/MULTI-HARNESS-COMPAT.md`, ADR-003) resolved only through GitHub's rename redirect, which breaks if a repo is ever re-created at the old path. Marketplace `1.8.4` → `1.8.5`, catalog `0.4.3` → `0.4.4`.
+- Dated snapshots and history (`CHANGELOG.md` past entries, `docs/plans/`, `docs/research/`, `docs/COMPAT-EXPANSION-2026-08-17.md`, `docs/P3-RENAME-HOLD.md`) are deliberately unchanged. This repo's own `ekson73/eko-claude-plugins` references are out of scope (governed by the P3 rename hold).
+
 ## [1.8.4] — 2026-09-17
 
 ### Fixed

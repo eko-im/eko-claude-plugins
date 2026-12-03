@@ -1,6 +1,6 @@
 {
   "name": "eko-claude-plugins",
-  "version": "1.8.4",
+  "version": "1.8.5",
   "owner": {
     "name": "Emilson Moraes",
     "email": "emilson.moraes@gmail.com",
@@ -11,7 +11,7 @@
     "repository": "https://github.com/ekson73/eko-claude-plugins",
     "license": "MIT",
     "homepage": "https://github.com/ekson73/eko-claude-plugins",
-    "lastUpdated": "2026-08-11"
+    "lastUpdated": "2026-12-03"
   },
   "plugins": [
     {
@@ -20,15 +20,15 @@
       "author": {
         "name": "MAOS Community",
         "email": "emilson.moraes@gmail.com",
-        "url": "https://github.com/ekson73/multi-agent-os"
+        "url": "https://github.com/eko-im/multi-agent-os"
       },
       "source": {
         "source": "url",
-        "url": "https://github.com/ekson73/multi-agent-os.git",
+        "url": "https://github.com/eko-im/multi-agent-os.git",
         "ref": "main"
       },
       "category": "ai-agents",
-      "repository": "https://github.com/ekson73/multi-agent-os",
+      "repository": "https://github.com/eko-im/multi-agent-os",
       "license": "MIT",
       "keywords": [
         "agent-skills",
@@ -44,7 +44,7 @@
         "sentinel",
         "skills-sh"
       ],
-      "homepage": "https://github.com/ekson73/multi-agent-os"
+      "homepage": "https://github.com/eko-im/multi-agent-os"
     }
   ]
 }
