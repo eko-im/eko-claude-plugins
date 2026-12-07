@@ -159,7 +159,7 @@
     "skills_cli": "1.5.22",
     "dogfood": {
       "date": "2026-08-10",
-      "command": "npx skills add eko-im/multi-agent-os -l",
+      "command": "npx skills add ekson73/multi-agent-os -l",
       "skills_found": 81,
       "skipped_fixed": "multi-agent-os#skills-frontmatter 1.22.1"
     },
