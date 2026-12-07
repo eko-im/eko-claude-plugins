@@ -5,7 +5,7 @@
 | **Kiro eko status** | `docs` |
 | **Kiro Crew eko status** | `docs` (feature surface, not separate mall) |
 | **Domain** | distribution pointer only |
-| **Upstream** | https://github.com/ekson73/multi-agent-os |
+| **Upstream** | https://github.com/eko-im/multi-agent-os |
 | **Research** | [HOST-RESEARCH-2026-08.md](../../docs/research/HOST-RESEARCH-2026-08.md) |
 
 ## Kiro packaging surfaces (honest)
@@ -25,7 +25,7 @@ Step 1 alone leaves Kiro Crew with none of the skills.
 ```bash
 # 1 — kiro-cli AND the Kiro IDE default agent (both read ~/.kiro/skills).
 #     Skills landing here are automatically available as /slash commands.
-npx skills add ekson73/multi-agent-os -g -a kiro-cli
+npx skills add eko-im/multi-agent-os -g -a kiro-cli
 
 # 2 — Kiro Crew reads ~/.kiro/crew/skills + skills.extra_paths and is NOT
 #     covered by the skills CLI. Inspect its existing extra paths first.

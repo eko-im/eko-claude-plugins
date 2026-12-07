@@ -3,7 +3,7 @@
 | Field | Value |
 |---|---|
 | **Role of this repo** | **Distribution index** (discovery + install pointers) |
-| **Product / agentic-tools** | Always **upstream** — default `ekson73/multi-agent-os` (`maos`) |
+| **Product / agentic-tools** | Always **upstream** — default `eko-im/multi-agent-os` (`maos`) |
 | **SSOT statuses** | [`../registry/catalog.json`](../registry/catalog.json) |
 | **Host detail** | [`../hosts/`](../hosts/) |
 | **Rename** | [`P3-RENAME-HOLD.md`](./P3-RENAME-HOLD.md) — BC GitHub name `eko-claude-plugins` |
@@ -32,16 +32,16 @@
 
 | Harness | catalog status | Primary install (copy/paste) | Secondary / notes |
 |---|---|---|---|
-| **Claude Code** | `ready` | `/plugin marketplace add ekson73/eko-claude-plugins` then `/plugin install maos@eko-claude-plugins` | Optional: `npx skills add ekson73/multi-agent-os -g -a claude-code` |
-| **Pi** | `ready` | `pi install git:github.com/ekson73/multi-agent-os@main` | Skills CLI optional |
-| **OpenCode** | `ready` | Thin plugin file → see [hosts/opencode](../hosts/opencode/); **and/or** `npx skills add ekson73/multi-agent-os -g -a opencode` | Plugin ≠ full skill corpus |
-| **Codex** | `docs` | `npx skills add ekson73/multi-agent-os -g -a codex` | No Claude-style marketplace in eko |
-| **Gemini CLI** | `docs` | `npx skills add ekson73/multi-agent-os -g -a gemini-cli` | Also **Extensions** (Google-owned); eko docs only. See Antigravity transition |
-| **Antigravity** | `docs` | `npx skills add ekson73/multi-agent-os -g -a '*'` | Sibling/successor CLI to Gemini (2026 transition messaging); not a separate eko mall |
-| **GitHub Copilot** | `docs` | `npx skills add ekson73/multi-agent-os -g -a github-copilot` | Native Copilot plugins/MCP exist; skills = discovery bridge |
-| **AWS Kiro** | `docs` | `npx skills add ekson73/multi-agent-os -g -a kiro-cli` | Serves kiro-cli **and** the Kiro IDE default agent; skills there are auto-registered as `/slash` commands. Skills+MCP+ACP+Open VSX — eko ≠ Open VSX publisher |
+| **Claude Code** | `ready` | `/plugin marketplace add eko-im/eko-claude-plugins` then `/plugin install maos@eko-claude-plugins` | Optional: `npx skills add eko-im/multi-agent-os -g -a claude-code` |
+| **Pi** | `ready` | `pi install git:github.com/eko-im/multi-agent-os@main` | Skills CLI optional |
+| **OpenCode** | `ready` | Thin plugin file → see [hosts/opencode](../hosts/opencode/); **and/or** `npx skills add eko-im/multi-agent-os -g -a opencode` | Plugin ≠ full skill corpus |
+| **Codex** | `docs` | `npx skills add eko-im/multi-agent-os -g -a codex` | No Claude-style marketplace in eko |
+| **Gemini CLI** | `docs` | `npx skills add eko-im/multi-agent-os -g -a gemini-cli` | Also **Extensions** (Google-owned); eko docs only. See Antigravity transition |
+| **Antigravity** | `docs` | `npx skills add eko-im/multi-agent-os -g -a '*'` | Sibling/successor CLI to Gemini (2026 transition messaging); not a separate eko mall |
+| **GitHub Copilot** | `docs` | `npx skills add eko-im/multi-agent-os -g -a github-copilot` | Native Copilot plugins/MCP exist; skills = discovery bridge |
+| **AWS Kiro** | `docs` | `npx skills add eko-im/multi-agent-os -g -a kiro-cli` | Serves kiro-cli **and** the Kiro IDE default agent; skills there are auto-registered as `/slash` commands. Skills+MCP+ACP+Open VSX — eko ≠ Open VSX publisher |
 | **Kiro Crew** | `docs` | First install the AWS Kiro skills above (`-a kiro-cli`). Run `kirocrew config get skills.extra_paths`, then `kirocrew config edit` to append `~/.kiro/skills` without removing existing paths; verify with `kirocrew config get skills.extra_paths` | **A second, separate loader — NOT covered by the skills CLI.** Points Crew at the installed Kiro skills. After editing, start a new session or use agent Reload; if the skill is still absent, restart the gateway. |
-| **Warp** | `docs` | `npx skills add ekson73/multi-agent-os -g -a '*'` | Thin 3p pack mall |
+| **Warp** | `docs` | `npx skills add eko-im/multi-agent-os -g -a '*'` | Thin 3p pack mall |
 | **ChatGPT store** | `n/a` | — | OpenAI-controlled |
 | **VS Code Marketplace** | `n/a` | — | Editor extensions ≠ agent pack index |
 | **Grok / Muse** | `n/a` | — | Not pack hosts for eko |
@@ -49,7 +49,7 @@
 ### Universal one-liner (when unsure of agent id)
 
 ```bash
-npx skills add ekson73/multi-agent-os -g -a '*' -y
+npx skills add eko-im/multi-agent-os -g -a '*' -y
 ```
 
 Installs skills into **all agents the skills CLI detects** on the machine. Prefer explicit `-a <id>` when known.
@@ -59,8 +59,8 @@ Installs skills into **all agents the skills CLI detects** on the machine. Prefe
 skills CLI agent identifiers **evolve**. If `-a gemini-cli` / `github-copilot` / `kiro-cli` fails:
 
 ```bash
-npx skills add ekson73/multi-agent-os -l          # list skills in repo
-npx skills add ekson73/multi-agent-os -g -a '*' -y  # all detected agents
+npx skills add eko-im/multi-agent-os -l          # list skills in repo
+npx skills add eko-im/multi-agent-os -g -a '*' -y  # all detected agents
 ```
 
 eko documents **intent**; the CLI is the runtime authority for supported `-a` values.
