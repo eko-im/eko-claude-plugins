@@ -10,6 +10,11 @@
 - `scripts/validate-catalog.sh`: fails when a workflow uses an action not pinned to a full commit SHA or has no top-level `permissions` block.
 - Added `.github/CODEOWNERS` and `SECURITY.md` (reporting, controls, compromised-upstream tabletop). Issue #2.
 
+## [1.8.5] — 2026-12-07
+
+### Changed
+- **Repo references now name the `eko-im` org directly** (#41): `multi-agent-os` and this repo moved from `ekson73/` to `eko-im/`; the marketplace source, catalog installs/upstreams, host guides and agent docs no longer rely on GitHub's rename redirect. History, dated docs and ADRs keep the names they had. Marketplace `1.8.4` → `1.8.5`, catalog `0.4.3` → `0.4.4` (release marker for that change).
+
 ## [1.8.4] — 2026-09-17
 
 ### Fixed
