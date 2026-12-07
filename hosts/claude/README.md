@@ -12,7 +12,7 @@ First-class **plugin marketplace** (Anthropic). This hub *is* a Claude marketpla
 
 ## Install (BC path until GitHub rename P3)
 ```text
-/plugin marketplace add ekson73/eko-claude-plugins
+/plugin marketplace add eko-im/eko-claude-plugins
 /plugin install maos@eko-claude-plugins
 ```
 Update: `/plugin marketplace update eko-claude-plugins`

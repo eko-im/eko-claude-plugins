@@ -32,7 +32,7 @@
 
 | Harness | catalog status | Primary install (copy/paste) | Secondary / notes |
 |---|---|---|---|
-| **Claude Code** | `ready` | `/plugin marketplace add ekson73/eko-claude-plugins` then `/plugin install maos@eko-claude-plugins` | Optional: `npx skills add eko-im/multi-agent-os -g -a claude-code` |
+| **Claude Code** | `ready` | `/plugin marketplace add eko-im/eko-claude-plugins` then `/plugin install maos@eko-claude-plugins` | Optional: `npx skills add eko-im/multi-agent-os -g -a claude-code` |
 | **Pi** | `ready` | `pi install git:github.com/eko-im/multi-agent-os@main` | Skills CLI optional |
 | **OpenCode** | `ready` | Thin plugin file → see [hosts/opencode](../hosts/opencode/); **and/or** `npx skills add eko-im/multi-agent-os -g -a opencode` | Plugin ≠ full skill corpus |
 | **Codex** | `docs` | `npx skills add eko-im/multi-agent-os -g -a codex` | No Claude-style marketplace in eko |

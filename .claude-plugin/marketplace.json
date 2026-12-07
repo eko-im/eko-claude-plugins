@@ -8,10 +8,10 @@
   },
   "metadata": {
     "description": "Eko Plugin Marketplace hub (DECIDED system-name: eko-plugin-marketplace; GitHub BC eko-claude-plugins; RENAME_HOLD). Claude marketplace + multi-host catalog pointers. Product SSOT: multi-agent-os \u22651.22.1.",
-    "repository": "https://github.com/ekson73/eko-claude-plugins",
+    "repository": "https://github.com/eko-im/eko-claude-plugins",
     "license": "MIT",
-    "homepage": "https://github.com/ekson73/eko-claude-plugins",
-    "lastUpdated": "2026-12-03"
+    "homepage": "https://github.com/eko-im/eko-claude-plugins",
+    "lastUpdated": "2026-12-07"
   },
   "plugins": [
     {

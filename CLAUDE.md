@@ -41,7 +41,7 @@ eko-claude-plugins/                    # Marketplace root (this repo)
 | Purpose | **Marketplace** (index of plugins) | **Plugin** (actual functionality) |
 | Key File | `marketplace.json` | `plugin.json` |
 | Contains | Plugin references | Commands, agents, skills, hooks |
-| Installation | in-session `/plugin marketplace add ekson73/eko-claude-plugins` | `/plugin install <name>@eko-claude-plugins` |
+| Installation | in-session `/plugin marketplace add eko-im/eko-claude-plugins` | `/plugin install <name>@eko-claude-plugins` |
 
 ---
 

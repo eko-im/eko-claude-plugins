@@ -2,16 +2,18 @@
 
 ## [Unreleased]
 
+### Changed
+- Repos moved from `ekson73` to the `eko-im` org (2026-12-06/07, eko-im/eko-backlog#367). `marketplace.json`, `registry/catalog.json`, `.claude/ecc-tools.json`, the host guides, `MULTI-HARNESS-COMPAT.md` and the agent docs now name `eko-im/multi-agent-os` and `eko-im/eko-claude-plugins`. Old names still redirect. Dated docs, the P3 rename plan, ADRs, inherited instincts, the schema `$id` and the owner profile link are unchanged. Refs eko-im/eko-backlog#368.
+
 ### Security
 - `validate-catalog.yml`: `actions/checkout` pinned to a commit SHA, `persist-credentials: false`, explicit `permissions: contents: read`.
 - `scripts/validate-catalog.sh`: fails when a workflow uses an action not pinned to a full commit SHA or has no top-level `permissions` block.
 - Added `.github/CODEOWNERS` and `SECURITY.md` (reporting, controls, compromised-upstream tabletop). Issue #2.
 
-## [1.8.5] — 2026-12-03
+## [1.8.5] — 2026-12-07
 
-### Fixed
-- **`multi-agent-os` now points at its current owner, `eko-im/multi-agent-os`.** The repo moved from `ekson73/` to `eko-im/`; every live reference (the `maos` marketplace source, `registry/catalog.json` installs/upstreams, `hosts/*`, `README.md`, `CLAUDE.md`, `AGENTS.md`, `docs/MULTI-HARNESS-COMPAT.md`, ADR-003) resolved only through GitHub's rename redirect, which breaks if a repo is ever re-created at the old path. Marketplace `1.8.4` → `1.8.5`, catalog `0.4.3` → `0.4.4`.
-- Dated snapshots and history (`CHANGELOG.md` past entries, `docs/plans/`, `docs/research/`, `docs/COMPAT-EXPANSION-2026-08-17.md`, `docs/P3-RENAME-HOLD.md`) are deliberately unchanged. This repo's own `ekson73/eko-claude-plugins` references are out of scope (governed by the P3 rename hold).
+### Changed
+- **Repo references now name the `eko-im` org directly** (#41): `multi-agent-os` and this repo moved from `ekson73/` to `eko-im/`; the marketplace source, catalog installs/upstreams, host guides and agent docs no longer rely on GitHub's rename redirect. History, dated docs and ADRs keep the names they had. Marketplace `1.8.4` → `1.8.5`, catalog `0.4.3` → `0.4.4` (release marker for that change).
 
 ## [1.8.4] — 2026-09-17
 

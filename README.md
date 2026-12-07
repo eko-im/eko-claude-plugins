@@ -47,7 +47,7 @@ Full research: [`docs/HOST-MATRIX-2026-08.md`](./docs/HOST-MATRIX-2026-08.md) ·
 Plugin management runs **inside a Claude Code session** via the `/plugin` command (there is **no** shell `claude plugins` subcommand):
 
 ```text
-/plugin marketplace add ekson73/eko-claude-plugins
+/plugin marketplace add eko-im/eko-claude-plugins
 /plugin install maos@eko-claude-plugins
 /reload-plugins
 ```
@@ -106,7 +106,7 @@ Sentinel Protocol (anomaly detection / loop prevention) · Status Map observabil
 To suggest a plugin for this marketplace:
 
 1. Ensure your plugin has a valid `.claude-plugin/plugin.json`.
-2. Open an [issue](https://github.com/ekson73/eko-claude-plugins/issues) with plugin details, **or** submit a PR adding it to `marketplace.json` (float `github` source per ADR-001).
+2. Open an [issue](https://github.com/eko-im/eko-claude-plugins/issues) with plugin details, **or** submit a PR adding it to `marketplace.json` (float `github` source per ADR-001).
 
 **Plugin requirements**: public GitHub repo · valid `plugin.json` · MIT-or-compatible license · `README.md`. Maintainers work via **worktree → branch → PR → squash-merge** per [`AGENTS.md`](./AGENTS.md) / ADR-002 (never commit `main` directly). Do **not** add a per-plugin `"version"` field to `marketplace.json` (it breaks `/plugin update`).
 

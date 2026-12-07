@@ -15,7 +15,7 @@
           "status": "ready",
           "kind": "claude-marketplace-plugin",
           "install": "/plugin install maos@eko-claude-plugins",
-          "marketplace": "ekson73/eko-claude-plugins",
+          "marketplace": "eko-im/eko-claude-plugins",
           "skills_install": "npx skills add eko-im/multi-agent-os -g -a claude-code  # optional alt to marketplace plugin",
           "research_as_of": "2026-08-10",
           "runtime_signal": "claude-code npm ~2.1.226 (2026-08)"
@@ -149,7 +149,7 @@
     "doc": "docs/MULTI-HARNESS-COMPAT.md",
     "portable_skills_cli": "npx skills add eko-im/multi-agent-os",
     "product_ssot": "https://github.com/eko-im/multi-agent-os",
-    "distribution_ssot": "https://github.com/ekson73/eko-claude-plugins",
+    "distribution_ssot": "https://github.com/eko-im/eko-claude-plugins",
     "agent_id_note": "Pass -a <id> as supported by current skills CLI; use -a '*' for all detected agents; ids evolve \u2014 verify with skills add --help / list",
     "research": "docs/research/HOST-RESEARCH-2026-08.md",
     "research_as_of": "2026-08-10",
@@ -159,7 +159,7 @@
     "skills_cli": "1.5.22",
     "dogfood": {
       "date": "2026-08-10",
-      "command": "npx skills add eko-im/multi-agent-os -l",
+      "command": "npx skills add ekson73/multi-agent-os -l",
       "skills_found": 81,
       "skipped_fixed": "multi-agent-os#skills-frontmatter 1.22.1"
     },
