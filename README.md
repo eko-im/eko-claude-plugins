@@ -6,7 +6,7 @@
 [![Branching: GitHub Flow](https://img.shields.io/badge/branching-GitHub%20Flow%20(Class%20B)-0a7bbb)](./AGENTS.md)
 
 > **Role:** multi-host **distribution / discovery hub** (marketplace + registry of pack pointers).  
-> **Not a plugin. Not agentic-tools.** Product packs (e.g. `maos`) live in upstream repos such as [`multi-agent-os`](https://github.com/ekson73/multi-agent-os).  
+> **Not a plugin. Not agentic-tools.** Product packs (e.g. `maos`) live in upstream repos such as [`multi-agent-os`](https://github.com/eko-im/multi-agent-os).  
 > **Name DECIDED:** [`eko-plugin-marketplace`](./docs/NAMING.md) (HITL **A**) · GitHub **`eko-claude-plugins`** · **[RENAME_HOLD=active](./docs/P3-RENAME-HOLD.md)** · cutover plan [DRAFTED](./docs/plans/P3-rename-cutover-plan.md) (execution needs GO) · [Roadmap](./docs/ROADMAP.md).
 >
 > **Multi-harness:** [MULTI-HARNESS-COMPAT](./docs/MULTI-HARNESS-COMPAT.md) · [research 2026-08 council](./docs/research/HOST-RESEARCH-2026-08.md) — ready: Claude/Pi/OpenCode; spine: Agent Skills → MAOS.
@@ -47,7 +47,7 @@ Full research: [`docs/HOST-MATRIX-2026-08.md`](./docs/HOST-MATRIX-2026-08.md) ·
 Plugin management runs **inside a Claude Code session** via the `/plugin` command (there is **no** shell `claude plugins` subcommand):
 
 ```text
-/plugin marketplace add ekson73/eko-claude-plugins
+/plugin marketplace add eko-im/eko-claude-plugins
 /plugin install maos@eko-claude-plugins
 /reload-plugins
 ```
@@ -81,7 +81,7 @@ Claude Code also auto-checks for marketplace updates at startup.
 
 | Plugin | Description | Category | Source | License |
 |--------|-------------|----------|--------|---------|
-| [maos](https://github.com/ekson73/multi-agent-os) | Multi-Agent Coordination Framework — orchestration, Sentinel Protocol, worktree governance, the Forge meta-agent; ships `maos-concierge` | AI Agents | `github:ekson73/multi-agent-os` @ `main` (float, ADR-001) | MIT |
+| [maos](https://github.com/eko-im/multi-agent-os) | Multi-Agent Coordination Framework — orchestration, Sentinel Protocol, worktree governance, the Forge meta-agent; ships `maos-concierge` | AI Agents | `github:eko-im/multi-agent-os` @ `main` (float, ADR-001) | MIT |
 
 > Versions are **not pinned** at the marketplace layer (float, ADR-001) — each plugin's canonical semver lives in its own upstream `plugin.json`.
 
@@ -106,7 +106,7 @@ Sentinel Protocol (anomaly detection / loop prevention) · Status Map observabil
 To suggest a plugin for this marketplace:
 
 1. Ensure your plugin has a valid `.claude-plugin/plugin.json`.
-2. Open an [issue](https://github.com/ekson73/eko-claude-plugins/issues) with plugin details, **or** submit a PR adding it to `marketplace.json` (float `github` source per ADR-001).
+2. Open an [issue](https://github.com/eko-im/eko-claude-plugins/issues) with plugin details, **or** submit a PR adding it to `marketplace.json` (float `github` source per ADR-001).
 
 **Plugin requirements**: public GitHub repo · valid `plugin.json` · MIT-or-compatible license · `README.md`. Maintainers work via **worktree → branch → PR → squash-merge** per [`AGENTS.md`](./AGENTS.md) / ADR-002 (never commit `main` directly). Do **not** add a per-plugin `"version"` field to `marketplace.json` (it breaks `/plugin update`).
 

@@ -5,7 +5,7 @@
 | **Gemini eko status** | `docs` |
 | **Antigravity eko status** | `docs` |
 | **Domain** | distribution pointer only |
-| **Upstream product** | https://github.com/ekson73/multi-agent-os |
+| **Upstream product** | https://github.com/eko-im/multi-agent-os |
 | **Research** | [HOST-RESEARCH-2026-08.md](../../docs/research/HOST-RESEARCH-2026-08.md) |
 | **Compat** | [MULTI-HARNESS-COMPAT.md](../../docs/MULTI-HARNESS-COMPAT.md) |
 
@@ -17,10 +17,10 @@
 ## Portable install (both)
 ```bash
 # preferred when agent id known
-npx skills add ekson73/multi-agent-os -g -a gemini-cli
+npx skills add eko-im/multi-agent-os -g -a gemini-cli
 
 # Antigravity / unknown id
-npx skills add ekson73/multi-agent-os -g -a '*' -y
+npx skills add eko-im/multi-agent-os -g -a '*' -y
 ```
 
 ## Native (not eko-hosted)

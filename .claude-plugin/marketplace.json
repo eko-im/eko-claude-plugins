@@ -8,9 +8,9 @@
   },
   "metadata": {
     "description": "Eko Plugin Marketplace hub (DECIDED system-name: eko-plugin-marketplace; GitHub BC eko-claude-plugins; RENAME_HOLD). Claude marketplace + multi-host catalog pointers. Product SSOT: multi-agent-os \u22651.22.1.",
-    "repository": "https://github.com/ekson73/eko-claude-plugins",
+    "repository": "https://github.com/eko-im/eko-claude-plugins",
     "license": "MIT",
-    "homepage": "https://github.com/ekson73/eko-claude-plugins",
+    "homepage": "https://github.com/eko-im/eko-claude-plugins",
     "lastUpdated": "2026-08-11"
   },
   "plugins": [
@@ -20,15 +20,15 @@
       "author": {
         "name": "MAOS Community",
         "email": "emilson.moraes@gmail.com",
-        "url": "https://github.com/ekson73/multi-agent-os"
+        "url": "https://github.com/eko-im/multi-agent-os"
       },
       "source": {
         "source": "url",
-        "url": "https://github.com/ekson73/multi-agent-os.git",
+        "url": "https://github.com/eko-im/multi-agent-os.git",
         "ref": "main"
       },
       "category": "ai-agents",
-      "repository": "https://github.com/ekson73/multi-agent-os",
+      "repository": "https://github.com/eko-im/multi-agent-os",
       "license": "MIT",
       "keywords": [
         "agent-skills",
@@ -44,7 +44,7 @@
         "sentinel",
         "skills-sh"
       ],
-      "homepage": "https://github.com/ekson73/multi-agent-os"
+      "homepage": "https://github.com/eko-im/multi-agent-os"
     }
   ]
 }

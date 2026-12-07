@@ -8,41 +8,41 @@
   "entries": [
     {
       "id": "maos",
-      "upstream": "https://github.com/ekson73/multi-agent-os",
+      "upstream": "https://github.com/eko-im/multi-agent-os",
       "license": "MIT",
       "providers": {
         "claude": {
           "status": "ready",
           "kind": "claude-marketplace-plugin",
           "install": "/plugin install maos@eko-claude-plugins",
-          "marketplace": "ekson73/eko-claude-plugins",
-          "skills_install": "npx skills add ekson73/multi-agent-os -g -a claude-code  # optional alt to marketplace plugin",
+          "marketplace": "eko-im/eko-claude-plugins",
+          "skills_install": "npx skills add eko-im/multi-agent-os -g -a claude-code  # optional alt to marketplace plugin",
           "research_as_of": "2026-08-10",
           "runtime_signal": "claude-code npm ~2.1.226 (2026-08)"
         },
         "pi": {
           "status": "ready",
           "kind": "pi-package-pointer",
-          "install": "pi install git:github.com/ekson73/multi-agent-os@main",
+          "install": "pi install git:github.com/eko-im/multi-agent-os@main",
           "note": "Root package.json pi.skills \u2014 multi-agent-os#313 closed via #315",
-          "upstream_issue": "ekson73/multi-agent-os#313",
-          "skills_install": "npx skills add ekson73/multi-agent-os -g -a '*'  # optional; pi package is primary",
+          "upstream_issue": "eko-im/multi-agent-os#313",
+          "skills_install": "npx skills add eko-im/multi-agent-os -g -a '*'  # optional; pi package is primary",
           "research_as_of": "2026-08-10"
         },
         "opencode": {
           "status": "ready",
           "kind": "opencode-plugin-pointer",
-          "install": "curl -fsSL -o ~/.config/opencode/plugins/maos.js https://raw.githubusercontent.com/ekson73/multi-agent-os/main/packaging/opencode-maos/index.js",
+          "install": "curl -fsSL -o ~/.config/opencode/plugins/maos.js https://raw.githubusercontent.com/eko-im/multi-agent-os/main/packaging/opencode-maos/index.js",
           "note": "Thin plugin packaging/opencode-maos \u2014 multi-agent-os#314 closed via #315; skills via npx skills add",
-          "upstream_issue": "ekson73/multi-agent-os#314",
-          "skills_install": "npx skills add ekson73/multi-agent-os -g -a opencode",
+          "upstream_issue": "eko-im/multi-agent-os#314",
+          "skills_install": "npx skills add eko-im/multi-agent-os -g -a opencode",
           "research_as_of": "2026-08-10",
           "runtime_signal": "opencode-ai npm ~1.18.x; gh ~196k\u2605"
         },
         "codex": {
           "status": "docs",
           "kind": "skills-cli-pointer",
-          "install": "npx skills add ekson73/multi-agent-os -g -a codex",
+          "install": "npx skills add eko-im/multi-agent-os -g -a codex",
           "note": "Skills + MCP. Portable: npx skills. No Claude-like 3p marketplace for eko to host.",
           "host_readme": "hosts/openai/README.md",
           "compat_note": "Agent Skills open standard; content in MAOS",
@@ -56,7 +56,7 @@
         "gemini": {
           "status": "docs",
           "kind": "skills-cli-pointer",
-          "install": "npx skills add ekson73/multi-agent-os -g -a gemini-cli",
+          "install": "npx skills add eko-im/multi-agent-os -g -a gemini-cli",
           "host_readme": "hosts/google/README.md",
           "compat_note": "Gemini CLI extensions exist separately; skills path is portable discovery",
           "note": "Gemini CLI also has Extensions (geminicli.com/extensions). eko does not publish extensions. 2026: free/One tier messaging transitions Gemini CLI \u2192 Antigravity CLI \u2014 see hosts/google.",
@@ -66,7 +66,7 @@
         "antigravity": {
           "status": "docs",
           "kind": "skills-cli-pointer",
-          "install": "npx skills add ekson73/multi-agent-os -g -a '*'",
+          "install": "npx skills add eko-im/multi-agent-os -g -a '*'",
           "host_readme": "hosts/google/README.md",
           "compat_note": "No stable registry; skills CLI best-effort if agent id detected",
           "note": "Treat as Google agentic CLI successor/sibling to Gemini CLI (2026 transition messaging). No separate eko marketplace. Skills best-effort until stable agent id.",
@@ -83,7 +83,7 @@
         "gh-copilot": {
           "status": "docs",
           "kind": "skills-cli-pointer",
-          "install": "npx skills add ekson73/multi-agent-os -g -a github-copilot",
+          "install": "npx skills add eko-im/multi-agent-os -g -a github-copilot",
           "host_readme": "hosts/microsoft/README.md",
           "compat_note": "Copilot also has native plugins/skills/MCP \u2014 skills.sh is the eko discovery bridge",
           "note": "Official Agent Skills + custom agents + hooks + MCP (GitHub docs). eko indexes MAOS via skills.sh only \u2014 not a Copilot app-store clone.",
@@ -95,7 +95,7 @@
         "aws-kiro": {
           "status": "docs",
           "kind": "skills-cli-pointer",
-          "install": "npx skills add ekson73/multi-agent-os -g -a kiro-cli",
+          "install": "npx skills add eko-im/multi-agent-os -g -a kiro-cli",
           "host_readme": "hosts/aws-kiro/README.md",
           "compat_note": "Kiro: AGENTS.md + Skills + MCP + Open VSX; eko does not publish Open VSX",
           "note": "Kiro: Skills + MCP + ACP + AGENTS.md + Open VSX. eko \u2260 Open VSX publisher. Crew = in-product multi-agent (see aws-kiro-crew).",
@@ -116,7 +116,7 @@
         "warp": {
           "status": "docs",
           "kind": "skills-cli-pointer",
-          "install": "npx skills add ekson73/multi-agent-os -g -a '*'",
+          "install": "npx skills add eko-im/multi-agent-os -g -a '*'",
           "host_readme": "hosts/warp/README.md",
           "compat_note": "Thin 3p pack surface; skills install if Warp agent id supported by skills CLI",
           "research_as_of": "2026-08-10"
@@ -127,7 +127,7 @@
           "parent": "aws-kiro",
           "install": "kirocrew config get skills.extra_paths && kirocrew config edit && kirocrew config get skills.extra_paths",
           "requires": "aws-kiro install first",
-          "id_note": "First install with aws-kiro (`npx skills add ekson73/multi-agent-os -g -a kiro-cli`). Crew has NO skills-CLI agent id: it independently reads ~/.kiro/crew/skills plus skills.extra_paths. In `kirocrew config edit`, append `~/.kiro/skills` only if absent, preserving every existing path; `config set` replaces the entire list. Verify the final `config get` retains old paths and includes the new one. Start a new Crew session or use agent Reload, then ask Crew to find an installed skill; if absent, restart the gateway and try again because existing loaders may retain an earlier path snapshot.",
+          "id_note": "First install with aws-kiro (`npx skills add eko-im/multi-agent-os -g -a kiro-cli`). Crew has NO skills-CLI agent id: it independently reads ~/.kiro/crew/skills plus skills.extra_paths. In `kirocrew config edit`, append `~/.kiro/skills` only if absent, preserving every existing path; `config set` replaces the entire list. Verify the final `config get` retains old paths and includes the new one. Start a new Crew session or use agent Reload, then ask Crew to find an installed skill; if absent, restart the gateway and try again because existing loaders may retain an earlier path snapshot.",
           "note": "Kiro Crew is multi-agent orchestration inside Kiro, not a third-party marketplace. First install MAOS skills for Kiro (`-a kiro-cli`), then add ~/.kiro/skills to Crew's skills.extra_paths without replacing existing entries; configure crews in-product.",
           "host_readme": "hosts/aws-kiro/README.md",
           "research_as_of": "2026-08-10"
@@ -147,9 +147,9 @@
   },
   "compat": {
     "doc": "docs/MULTI-HARNESS-COMPAT.md",
-    "portable_skills_cli": "npx skills add ekson73/multi-agent-os",
-    "product_ssot": "https://github.com/ekson73/multi-agent-os",
-    "distribution_ssot": "https://github.com/ekson73/eko-claude-plugins",
+    "portable_skills_cli": "npx skills add eko-im/multi-agent-os",
+    "product_ssot": "https://github.com/eko-im/multi-agent-os",
+    "distribution_ssot": "https://github.com/eko-im/eko-claude-plugins",
     "agent_id_note": "Pass -a <id> as supported by current skills CLI; use -a '*' for all detected agents; ids evolve \u2014 verify with skills add --help / list",
     "research": "docs/research/HOST-RESEARCH-2026-08.md",
     "research_as_of": "2026-08-10",

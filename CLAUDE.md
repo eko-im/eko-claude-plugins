@@ -41,7 +41,7 @@ eko-claude-plugins/                    # Marketplace root (this repo)
 | Purpose | **Marketplace** (index of plugins) | **Plugin** (actual functionality) |
 | Key File | `marketplace.json` | `plugin.json` |
 | Contains | Plugin references | Commands, agents, skills, hooks |
-| Installation | in-session `/plugin marketplace add ekson73/eko-claude-plugins` | `/plugin install <name>@eko-claude-plugins` |
+| Installation | in-session `/plugin marketplace add eko-im/eko-claude-plugins` | `/plugin install <name>@eko-claude-plugins` |
 
 ---
 
@@ -59,7 +59,7 @@ eko-claude-plugins/                    # Marketplace root (this repo)
 
 | Plugin | Source type | Upstream | Source pin | Status |
 |--------|-------------|----------|------------|--------|
-| `maos` | `url` (HTTPS, official Anthropic) | [ekson73/multi-agent-os](https://github.com/ekson73/multi-agent-os) | `ref: main` (float, ADR-001) | Active |
+| `maos` | `url` (HTTPS, official Anthropic) | [eko-im/multi-agent-os](https://github.com/eko-im/multi-agent-os) | `ref: main` (float, ADR-001) | Active |
 
 > Versions are **not** pinned at the marketplace layer (float) — each plugin's canonical semver lives in its own upstream `plugin.json`.
 
@@ -173,7 +173,7 @@ grep '"version"' .claude-plugin/marketplace.json
 grep -E '^\[.+\]' CHANGELOG.md | head -2
 
 # 3. Check plugin URLs (replace with actual URL)
-curl -s -o /dev/null -w "%{http_code}" https://github.com/ekson73/multi-agent-os
+curl -s -o /dev/null -w "%{http_code}" https://github.com/eko-im/multi-agent-os
 ```
 
 ### Q: What triggers a marketplace version bump?
@@ -197,7 +197,7 @@ curl -s -o /dev/null -w "%{http_code}" https://github.com/ekson73/multi-agent-os
 
 | Repository | Purpose |
 |------------|---------|
-| [multi-agent-os](https://github.com/ekson73/multi-agent-os) | Multi-Agent Coordination Framework plugin |
+| [multi-agent-os](https://github.com/eko-im/multi-agent-os) | Multi-Agent Coordination Framework plugin |
 | [claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | Anthropic's official plugin directory |
 
 ---

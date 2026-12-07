@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+### Changed
+- Repos moved from `ekson73` to the `eko-im` org (2026-12-06/07, eko-im/eko-backlog#367). `marketplace.json`, `registry/catalog.json`, `.claude/ecc-tools.json`, the host guides, `MULTI-HARNESS-COMPAT.md` and the agent docs now name `eko-im/multi-agent-os` and `eko-im/eko-claude-plugins`. Old names still redirect. Dated docs, the P3 rename plan, ADRs, inherited instincts, the schema `$id` and the owner profile link are unchanged. Refs eko-im/eko-backlog#368.
+
 ### Security
 - `validate-catalog.yml`: `actions/checkout` pinned to a commit SHA, `persist-credentials: false`, explicit `permissions: contents: read`.
 - `scripts/validate-catalog.sh`: fails when a workflow uses an action not pinned to a full commit SHA or has no top-level `permissions` block.
